@@ -22,7 +22,7 @@ O diagrama abaixo ilustra o fluxo de uma requisição através dos componentes d
 
 ```
 /
-|-- producer_api_async.py   # API FastAPI (Produtor)
+|-- producer_api.py   # API FastAPI (Produtor)
 |-- worker_async.py         # Worker (Consumidor)
 |-- pyproject.toml          # Definição do projeto e dependências
 |-- Dockerfile              # Receita para construir a imagem da aplicação
